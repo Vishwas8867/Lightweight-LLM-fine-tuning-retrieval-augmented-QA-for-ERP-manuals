@@ -8,4 +8,7 @@ pypdf
 sentence-transformers
 python-dotenv
 langchain_huggingface
+pytesseract
+pdf2image
+Pillow
 pytest
